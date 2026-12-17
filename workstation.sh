@@ -1,5 +1,5 @@
 #!/bin/bash
-set -e
+set -ex
 
 # grow disk so /home and /var have space
 growpart /dev/nvme0n1 4 || true
